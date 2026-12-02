@@ -34,7 +34,7 @@ jobs:
         run: ./setup.sh --no-mcp "$PWD/lore"
 
       - name: Shared test sync
-        run: python3 lore/tests/sync-shared-tests.sh --check
+        run: bash lore/scripts/sync-shared-tests.sh --check
 
       - name: Doc count sync
         run: python3 lore/tests/sync-doc-counts.py --check
