@@ -23,6 +23,11 @@ canonical copies to all six agent repos and `destiny-agent-template/template/`.
 Verify with `bash scripts/sync-shared-tests.sh --check` and the per-agent
 `shared-helpers-test.sh` gate. Update this table if the set changes.
 
+`scripts/sync-shared-tests.sh` is workspace-wide: it walks the sibling agent
+checkouts listed in `series/agents.json`, so it runs from a grimoire checkout
+and not inside an agent's CI. Each agent repo checks its own side of the parity
+in CI with `bash tests/shared-helpers-test.sh`.
+
 Deliberately **not** shared: `setup.sh` (now identical by construction, not a
 test helper), persona tests, fixtures, public keys, and Drifter/Eris custom
 suites.
