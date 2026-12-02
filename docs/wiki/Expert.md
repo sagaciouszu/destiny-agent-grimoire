@@ -16,11 +16,15 @@ Repeatable, offline-capable workflow used by the release pipeline.
 git clone https://github.com/sagaciouszu/destiny-agent-grimoire.git
 cd destiny-agent-grimoire
 
-# All 12 agent repositories
-bash scripts/sync-agents.sh --clone
+# All 12 agent repositories, in the folder beside this clone
+grep -oE '"source": *"[^"]+"' series/agents.json | sed -E 's/.*"([^"]+)"$/\1/' |
+while read -r repo; do
+    git clone "https://github.com/sagaciouszu/$repo.git" "../$repo"
+done
 ```
 
-The sync script clones: drifter, eris, calus, zavala, ghost, mara-sov, saint-14, petra-venj, osiris, ikora, crow, sloane.
+The clone list comes from `series/agents.json`: drifter, eris, calus, zavala,
+ghost, mara-sov, saint-14, petra-venj, osiris, ikora, crow, sloane.
 
 ## Build the Grimoire
 
