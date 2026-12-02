@@ -14,6 +14,8 @@ MCP clients, deploy the agents and fix problems.
 | Set up the archive | [Getting Started](Getting-Started.md) |
 | Query from a shell | [Query CLI](Query-CLI.md) |
 | Find a command fast | [Reference Commands](Reference-Commands.md) |
+| Ask everyday questions | [Everyday Queries](Everyday-Queries.md) |
+| Use the skill | [Skills](Skills.md) |
 | Connect an MCP client | [MCP Server](MCP-Server.md) |
 | Work with the agents | [Agent Series](Agent-Series.md), [Agent Setup](Agent-Setup.md) |
 | Install on my OS | [Platform Notes](Platforms.md) |
